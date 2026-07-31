@@ -36,7 +36,8 @@
         <span>{{ item.name }}</span>
         <button class="btn btn-remove" @click="removeItem(index)">Remove</button>
       </div>
-      <div class="shop-list-buttons" v-if="shoppingList.length > 0">
+      <!-- <div class="shop-list-buttons" v-if="shoppingList.length > 0"> -->
+      <div class="shop-list-buttons">
         <template v-if="updateList">
           <button class="btn btn-save" @click="updateShoppinglist">Update</button>
           <button class="btn btn-delete" @click="cancelUpdate">Cancel</button>

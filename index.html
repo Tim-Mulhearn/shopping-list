@@ -147,8 +147,11 @@
       function updateShoppinglist() {
         const key = updateListKey.value;
 
+        // if (!updateList.value || !key) return;
+        // if (!Array.isArray(shoppingList.value) || shoppingList.value.length === 0) return;
+        // if (!Object.prototype.hasOwnProperty.call(savedLists.value, key)) return;
+        
         if (!updateList.value || !key) return;
-        if (!Array.isArray(shoppingList.value) || shoppingList.value.length === 0) return;
         if (!Object.prototype.hasOwnProperty.call(savedLists.value, key)) return;
 
         savedLists.value[key] = [...shoppingList.value];
